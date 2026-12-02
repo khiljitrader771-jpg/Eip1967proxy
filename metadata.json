@@ -1,0 +1,8 @@
+{
+  "name": "Remix ProxyForge 1967",
+  "description": "ERC-1967 proxy smart contract generator, EVM bytecode assembler, ABI encoder, and storage slot inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
